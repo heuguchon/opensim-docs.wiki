@@ -25,7 +25,7 @@ Grid 모드로 실행하기 위해서 OpenSim.ini.example을 OpenSim.ini로 복�
 ```
 
 ## GridCommon.ini
-데이터베이스 관련 설정을 한다.
+데이터베이스 관련 설정을 한다. GridCommon.ini.example => GridCommon.ini
 
 ```dosini
 [DatabaseService]
@@ -46,3 +46,6 @@ Grid 모드로 실행하기 위해서 OpenSim.ini.example을 OpenSim.ini로 복�
     ;  rather than caching_sha2_password is set in /etc/mysql/mysql.conf.d/mysqld.cnf (not applicable to MariaDB).
     ConnectionString = "Data Source=localhost;Database=opensim;User ID=opensim;Password=여기에비밀번호설정;Old Guids=true;SslMode=None;"
 ```
+
+## FlotsamCache.ini
+FlotsamCache 설정을 한다. FlotsamCache.ini.example => FlotsamCache.ini
