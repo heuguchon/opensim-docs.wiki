@@ -180,3 +180,13 @@ MSBuild version 17.3.2+561848881 for .NET
 
 경과 시간: 00:00:10.93
 ```
+
+# 머니모듈
+
+```console
+foo@bar:opensim$ git clone https://github.com/heuguchon/opensim.currency
+foo@bar:opensim$ cd opensim.currency
+foo@bar:opensim.currency$ ./runprebuild.dotnet.sh
+foo@bar:opensim.currency$ ./build.dotnet.sh
+```
+
