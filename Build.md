@@ -1,8 +1,15 @@
 사용 환경을 Unix 계열 OS에서 사용한다고 가정하고, Mono가 아닌 dotnet으로 실행하는 것을 가정.
 
 # 사전 준비
-.NET 6.0을 시스템에 설치하여야 한다.
+* .NET 6.0
+
 설치는 이 [링크](https://dotnet.microsoft.com/ko-kr/download/dotnet/6.0)에서 가능하다.
+
+* libgdiplus
+
+```console
+apt-get update && apt-get install -y apt-utils libgdiplus libc6-dev
+```
 
 # 빌드
 ## prebuild
